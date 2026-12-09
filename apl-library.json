@@ -1,20 +1,20 @@
 {
-  "name": "siliconcompiler",
-  "package": "siliconcompiler",
-  "version": "1.0.0",
-  "title": "مكتبة siliconcompiler — مكتبة siliconcompiler للغة APL للغة APL",
-  "description": "مكتبة siliconcompiler للغة APL. كلمات عربية للغة APL تلف حزمة siliconcompiler.",
-  "entry": "siliconcompiler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "siliconcompiler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "siliconcompiler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-siliconcompiler"
+ "name": "siliconcompiler",
+ "package": "siliconcompiler",
+ "version": "1.0.0",
+ "title": "مكتبة siliconcompiler للغة APL",
+ "description": "مكتبة siliconcompiler للغة APL. كلمات عربية للغة APL تلف حزمة siliconcompiler.",
+ "entry": "siliconcompiler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "siliconcompiler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "siliconcompiler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-siliconcompiler"
 }
