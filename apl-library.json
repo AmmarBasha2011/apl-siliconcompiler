@@ -3,7 +3,7 @@
  "package": "siliconcompiler",
  "version": "1.0.0",
  "title": "مكتبة siliconcompiler للغة APL",
- "description": "مكتبة siliconcompiler للغة APL. كلمات عربية للغة APL تلف حزمة siliconcompiler.",
+ "description": "تحويل التصميم إلى شرائح بأسماء عربية: التدفّق والأدوات.",
  "entry": "siliconcompiler_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
